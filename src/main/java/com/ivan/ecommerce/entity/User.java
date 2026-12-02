@@ -1,7 +1,6 @@
 package com.ivan.ecommerce.entity;
 
 import jakarta.persistence.*;
-
 import java.time.LocalDateTime;
 
 @Entity
@@ -24,4 +23,14 @@ public class User {
     private String role;
 
     private LocalDateTime createdAt;
+
+    public User(){}
+
+    public User(String name, String email, String password, String role, LocalDateTime createdAt) {
+        this.name = name;
+        this.email = email;
+        this.password = password;
+        this.role = role;
+        this.createdAt = createdAt;
+    }
 }
